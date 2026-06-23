@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Soha Car \u0026 Driver Service",
+  "description": "Premium car and driver rental service application with booking, pricing, and emergency tracking features.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
